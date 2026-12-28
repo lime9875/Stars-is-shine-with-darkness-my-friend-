@@ -1,0 +1,4 @@
+*.sql
+.dev.vars
+.env*
+README.md
